@@ -1,6 +1,6 @@
 # Setup Instructions
 
-> Link to API Overview: [API Overview](<PASTE_API_OVERVIEW_LINK_HERE>)
+> Link to API Overview: 
 
 ## Table of Contents
 - [Prerequisites](#prerequisites)
