@@ -1,6 +1,6 @@
 # Setup Instructions
 
-> Link to API Overview: 
+> Link to API Overview: [API Overview](https://github.com/alpha-worksub/react/wiki/API-Overview)
 
 ## Table of Contents
 - [Prerequisites](#prerequisites)
